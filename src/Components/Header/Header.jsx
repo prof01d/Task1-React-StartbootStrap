@@ -7,7 +7,7 @@ export default function Header() {
             <div className="row justifybetween upperCase text-white">
                 <a href="#" className='font-black'>Start BootStrap</a>
                 <nav>
-                    <ul className='row gap-10 font-bold' >
+                    <ul className='row gap-10 font-bold'>
                         <li>Portfolio</li>
                         <li>About</li>
                         <li>Contact Me</li>
