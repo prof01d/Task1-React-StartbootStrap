@@ -1,6 +1,6 @@
 .background{
     background-color: rgba(26, 188, 156, 1);
-    padding: 40px 0;
+    padding: 6rem 0;
 }
 .gap-5{
     gap: 25px;
@@ -13,13 +13,20 @@
     width: 2rem;
 }
 .devider_line{
-    background-color: white;
+    background-color:  white;
     width: 100%;
     max-width: 7rem;
     height: 0.25rem;
     border-radius: 1rem;
     border-color: #2c3e50;
     margin: 0 1.5rem;
+}
+.devider_custome{
+    margin: 1.25rem 0 1.5rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 .bootstrap{
     font-size: 4rem;
