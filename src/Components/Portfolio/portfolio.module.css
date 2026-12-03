@@ -1,4 +1,4 @@
-section{
+.section{
     padding: 6rem 0;
 }
 .devider_icon{
@@ -23,7 +23,7 @@ section{
 .center{
     text-align: center;
 }
-h2{
+.h2{
     font-size: 3rem;
     line-height: 2.5rem;
     color: rgba(44, 62, 80, 1);
