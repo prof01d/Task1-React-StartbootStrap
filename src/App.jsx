@@ -13,6 +13,7 @@ export default function App() {
         <Portfolio />
         <About />
         <Contact />
+        
 
     
   </>
