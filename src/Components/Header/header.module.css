@@ -1,9 +1,12 @@
 .background{
     background-color: rgba(44, 62, 80, 1);
-    padding: 3rem 0;
+    padding: 2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 10000;
 }
-.alogo{
-    font-size: 25px;
+.a_logo{
+    font-size: 1.75em;
     font-weight: 900;
     color: white;
 }
